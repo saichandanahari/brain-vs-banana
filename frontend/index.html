@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brain vs Banana 🍌 - Are You Smarter Than a Banana?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="cartoon-card" id="home-card">
+      <div class="banana-hero" id="hero-banana">🍌</div>
+      <h1 class="title">Brain vs Banana</h1>
+      <div class="tagline">😂 Are You Smarter Than a Banana?</div>
+      <p class="description">Answer 10 funny questions and prove your brain power against the mighty yellow fruit!</p>
+
+      <form id="start-form" onsubmit="handleStartQuiz(event)">
+        <div class="input-group">
+          <label for="player-name" class="input-label">Enter your name:</label>
+          <input 
+            type="text" 
+            id="player-name" 
+            class="cartoon-input" 
+            placeholder="e.g. Captain Smarty Pants" 
+            maxlength="25"
+            autocomplete="name"
+            required
+          >
+          <div id="name-error" class="error-msg">Please enter your name to start!</div>
+        </div>
+
+        <div class="button-group">
+          <button type="submit" id="start-quiz-btn" class="btn btn-primary">
+            Start Quiz 🚀
+          </button>
+          <a href="leaderboard.html" id="home-leaderboard-btn" class="btn btn-secondary">
+            🏆 Leaderboard
+          </a>
+        </div>
+      </form>
+
+      <div class="footer-credit">
+        🍌 Banana Intelligence Assessment System
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

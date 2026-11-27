@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Results | Brain vs Banana 🍌</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/result.css">
+</head>
+<body>
+  <div class="container">
+    <div class="cartoon-card" id="result-card">
+      <div class="banana-hero" id="result-banana-emoji">🏆</div>
+      <h1 class="title">Quiz Complete!</h1>
+      <div class="tagline" id="player-congrats">Great job, Player!</div>
+
+      <div class="score-circle" id="score-circle">
+        <div class="score-num" id="final-score-num">0</div>
+        <div class="score-total">/ 100</div>
+      </div>
+
+      <div class="category-badge" id="category-badge">👑 Banana Professor</div>
+      <p class="result-message" id="result-message">Calculating your banana intelligence quotient...</p>
+
+      <div class="saving-indicator" id="saving-indicator">
+        <span>💾 Saving score to database...</span>
+      </div>
+
+      <div class="button-group">
+        <a href="quiz.html" id="play-again-btn" class="btn btn-primary">
+          🔄 Play Again
+        </a>
+        <a href="leaderboard.html" id="result-leaderboard-btn" class="btn btn-secondary">
+          🏆 Leaderboard
+        </a>
+        <a href="index.html" id="result-home-btn" class="btn btn-secondary">
+          🏠 Home
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/result.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "Remix Brain vs Banana 🍌",
+  "description": "A fun cartoon-style MCQ quiz game to test if you are smarter than a banana with real-time score tracking and persistent SQLite leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

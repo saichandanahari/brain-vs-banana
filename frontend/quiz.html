@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz | Brain vs Banana 🍌</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/quiz.css">
+</head>
+<body>
+  <div class="container">
+    <div class="cartoon-card" id="quiz-container">
+      <div class="quiz-header">
+        <div class="player-badge" id="player-badge">👤 Player: <span id="display-player-name">Player</span></div>
+        <div class="score-badge" id="score-badge">🍌 Score: <span id="display-score">0</span></div>
+      </div>
+
+      <div class="progress-container">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+
+      <div class="question-card" id="question-card">
+        <div class="q-indicator" id="q-indicator">Question 1 of 10</div>
+        <div class="visual-badge" id="visual-badge">🍌</div>
+        <h2 class="question-text" id="question-text">Loading question...</h2>
+
+        <div class="options-grid" id="options-grid">
+          <!-- Dynamically populated options -->
+        </div>
+
+        <div class="feedback-box" id="feedback-box">
+          <!-- Dynamically populated feedback -->
+        </div>
+
+        <div class="next-btn-container" id="next-btn-container">
+          <button id="next-btn" class="btn btn-primary" onclick="handleNextQuestion()">
+            Next Question ➡️
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/questions.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

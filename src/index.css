@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Fredoka', system-ui, -apple-system, sans-serif;
+}

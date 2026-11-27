@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leaderboard | Brain vs Banana 🍌</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/result.css">
+</head>
+<body>
+  <div class="container">
+    <div class="cartoon-card" id="leaderboard-card">
+      <div class="banana-hero" id="leaderboard-icon">🏆</div>
+      <h1 class="title">Brain vs Banana</h1>
+      <div class="tagline">🏆 Top Banana Thinkers</div>
+      <p class="description">The official hall of fame for players who dared to take on the banana!</p>
+
+      <div id="loading-leaderboard" class="saving-indicator">
+        <span>🔄 Loading top scores from database...</span>
+      </div>
+
+      <div id="empty-state" class="description" style="display: none; margin: 20px 0; font-weight: 700; color: #b45309;">
+        😂 No scores yet. Be the first!
+      </div>
+
+      <table class="leaderboard-table" id="leaderboard-table" style="display: none;">
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Player Name</th>
+            <th style="text-align: right;">Score</th>
+          </tr>
+        </thead>
+        <tbody id="leaderboard-body">
+          <!-- Populated from GET /api/scores -->
+        </tbody>
+      </table>
+
+      <div class="button-group" style="margin-top: 24px;">
+        <a href="quiz.html" id="leaderboard-play-btn" class="btn btn-primary">
+          🚀 Take Quiz
+        </a>
+        <a href="index.html" id="leaderboard-home-btn" class="btn btn-secondary">
+          🏠 Home
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/leaderboard.js"></script>
+</body>
+</html>
